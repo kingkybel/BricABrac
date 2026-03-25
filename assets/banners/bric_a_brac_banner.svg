@@ -1,0 +1,104 @@
+<svg width="1600" height="400" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BricABrac banner">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#1A2225" />
+      <stop offset="60%" stop-color="#2B2F31" />
+      <stop offset="100%" stop-color="#383D3F" />
+    </linearGradient>
+    <linearGradient id="pop" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0%" stop-color="#70D3A3" />
+      <stop offset="40%" stop-color="#48B075" />
+      <stop offset="100%" stop-color="#2E6E4F" />
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="400" rx="28" fill="url(#bg)" />
+
+  <g stroke="url(#pop)" stroke-width="2" fill="none">
+    <path d="M0 320c130-80 220 40 360 0s220-140 360-20 210 120 340 30 220-100 340-30 150 80 250 10"
+          stroke-linecap="round" opacity="0.7" filter="url(#glow)" />
+    <path d="M0 280c100-40 200 10 340-20s200-140 320-20 190 110 310 0 180-40 280 10 160-60 220-20"
+          stroke-linecap="round" opacity="0.5" />
+  </g>
+
+  <g fill="none" stroke="#4B5A53" stroke-width="1.5">
+    <line x1="320" y1="80" x2="400" y2="40" />
+    <line x1="360" y1="110" x2="440" y2="70" />
+    <line x1="400" y1="60" x2="520" y2="20" stroke-dasharray="6 3" />
+    <line x1="520" y1="120" x2="640" y2="60" stroke-dasharray="3 3" />
+  </g>
+
+  <g stroke="#405149" stroke-width="3" fill="none">
+    <circle cx="360" cy="260" r="60" opacity="0.6" />
+    <circle cx="360" cy="260" r="30" opacity="0.8" />
+    <path d="M320 260h80M360 220v80" stroke-linecap="round" />
+  </g>
+
+  <g>
+    <rect x="980" y="220" width="220" height="120" rx="16" fill="#263129" stroke="#5DAE7A" stroke-width="4" />
+    <rect x="1000" y="240" width="180" height="80" rx="10" fill="#38433E" stroke="#91D5B2" stroke-width="2" />
+    <circle cx="1090" cy="280" r="22" fill="url(#pop)" stroke="#8FCEB5" stroke-width="3" />
+    <circle cx="1090" cy="280" r="8" fill="#1A2A25" />
+    <path d="M1090 258 v-40 M1075 235 h30" stroke="#91D5B2" stroke-width="3" stroke-linecap="round" />
+    <path d="M1010 270 l60 -40 l60 40" stroke="#6EB085" stroke-width="3" stroke-linecap="round" />
+  </g>
+
+  <g transform="translate(120, 180)">
+    <rect width="120" height="120" rx="12" fill="#2A4339" stroke="#5DAE7A" stroke-width="3" />
+    <text x="60" y="70" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="40" fill="#9FE7C3">
+      ?
+    </text>
+    <text x="60" y="110" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="12" fill="#A8C9B5">
+      teachable bits
+    </text>
+  </g>
+
+  <g transform="translate(400, 170)">
+    <rect x="0" y="0" width="120" height="20" rx="4" fill="#355141" />
+    <rect x="0" y="30" width="120" height="20" rx="4" fill="#3F5A4C" />
+    <rect x="0" y="60" width="120" height="20" rx="4" fill="#4F6D5F" />
+    <text x="60" y="45" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="16" fill="#CFE7D9">
+      bric-a-brac
+    </text>
+  </g>
+
+  <g transform="translate(140, 255)">
+    <circle cx="0" cy="0" r="12" fill="#86D7A8" opacity="0.7" />
+    <circle cx="40" cy="-10" r="8" fill="#5BB87A" />
+    <circle cx="70" cy="5" r="10" fill="#3C8A64" />
+    <rect x="95" y="-5" width="6" height="40" fill="#5BB87A" />
+  </g>
+
+  <g transform="translate(900, 80)">
+    <path d="M0 0 l-30 40 30 40 30-40z" fill="#2E5A49" stroke="#71D69F" stroke-width="3" />
+    <circle cx="0" cy="0" r="5" fill="#8EE0B4" />
+    <circle cx="0" cy="40" r="5" fill="#8EE0B4" />
+  </g>
+
+  <g transform="translate(140, 250)">
+    <text font-family="Montserrat, Arial, sans-serif" font-size="88" font-weight="700" fill="#F5FFF4">
+      BricABrac
+    </text>
+    <text y="90" font-family="Inter, Arial, sans-serif" font-size="28" fill="#95BDA9">
+      A scattered collection of teachable odds-and-ends
+    </text>
+    <text y="125" font-family="Inter, Arial, sans-serif" font-size="20" fill="#80A88E">
+      green, grey, and deliberately unpolished
+    </text>
+  </g>
+
+  <g transform="translate(1250, 60)">
+    <rect x="-140" y="-70" width="70" height="70" rx="8" fill="#27312C" stroke="#59C07A" stroke-width="3" />
+    <rect x="-60" y="-30" width="100" height="30" rx="6" fill="#32433C" stroke="#5DAE7A" stroke-width="2" />
+    <circle cx="-90" cy="10" r="10" fill="none" stroke="#77D8A6" stroke-width="3" />
+    <circle cx="-60" cy="10" r="6" fill="#91D5B2" />
+    <polyline points="-40,10 -20,0 0,10 20,0" fill="none" stroke="#5DAE7A" stroke-width="3" stroke-linecap="round" />
+  </g>
+</svg>
